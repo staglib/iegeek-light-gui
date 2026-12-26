@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ieGeek floodlight camera">
+  <title>ieGeek Floodlight</title>
+  <rect width="512" height="512" rx="96" fill="#0e1013"/>
+  <circle cx="368" cy="256" r="150" fill="#ffb454" opacity="0.12"/>
+  <circle cx="368" cy="256" r="98" fill="#ffb454" opacity="0.10"/>
+  <!-- wall mount plate and arm -->
+  <rect x="56" y="122" width="36" height="268" rx="16" fill="#767e8b"/>
+  <circle cx="74" cy="152" r="7" fill="#2a2f38"/>
+  <circle cx="74" cy="360" r="7" fill="#2a2f38"/>
+  <rect x="88" y="222" width="74" height="30" rx="10" fill="#9aa3af"/>
+  <!-- camera body, tilted slightly down -->
+  <g transform="rotate(-6 265 255)">
+    <rect x="138" y="194" width="252" height="120" rx="24" fill="#e8eaed"/>
+    <path d="M162 194 L366 194 Q390 194 390 218 L390 232 L138 232 L138 218 Q138 194 162 194 Z" fill="#ffffff" opacity="0.65"/>
+    <rect x="138" y="298" width="252" height="16" rx="8" fill="#9aa3af"/>
+    <!-- front face -->
+    <path d="M338 194 L390 214 L390 294 L338 314 Z" fill="#2a2f38"/>
+    <!-- lens -->
+    <circle cx="365" cy="240" r="21" fill="#0e1013" stroke="#9aa3af" stroke-width="5"/>
+    <circle cx="358" cy="233" r="6" fill="#e8eaed" opacity="0.8"/>
+    <!-- floodlight LEDs -->
+    <circle cx="352" cy="290" r="9" fill="#ffb454"/>
+    <circle cx="376" cy="284" r="9" fill="#ffb454"/>
+    <!-- PIR dome under front -->
+    <ellipse cx="332" cy="322" rx="21" ry="10" fill="#767e8b"/>
+  </g>
+  <!-- light rays -->
+  <g stroke="#ffb454" stroke-width="22" stroke-linecap="round">
+    <line x1="414" y1="218" x2="474" y2="188"/>
+    <line x1="422" y1="256" x2="484" y2="256"/>
+    <line x1="414" y1="294" x2="474" y2="324"/>
+  </g>
+  <g fill="#ffd9a0">
+    <circle cx="462" cy="142" r="7"/>
+    <circle cx="486" cy="356" r="6"/>
+    <circle cx="436" cy="392" r="5"/>
+  </g>
+</svg>

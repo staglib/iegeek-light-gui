@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=ieGeek Floodlight
+Comment=Local control, live view and schedule for the ieGeek floodlight camera
+Exec=xdg-open http://127.0.0.1:18600/
+Icon=iegeek-light-gui
+Terminal=false
+Categories=Utility;
+Keywords=camera;floodlight;light;security;

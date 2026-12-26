@@ -1,0 +1,17 @@
+[Unit]
+Description=ieGeek Floodlight GUI and timer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/lib/iegeek-light-gui/iegeek-light-gui serve --env %h/.config/iegeek-light-gui/.env
+Environment=GUI_PORT=18600
+Environment=TIMER_CONFIG=%h/.config/iegeek-light-gui/timer.conf
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+ReadWritePaths=%h/.config/iegeek-light-gui
+
+[Install]
+WantedBy=default.target

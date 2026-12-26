@@ -1,0 +1,10 @@
+/target/
+.env
+.env.*
+!.env.example
+timer.conf
+*.log
+.opencode/
+# Local-only vault notes and a stray byte-identical duplicate of src/main.rs
+BACKLOG.md
+/main.rs
